@@ -4,7 +4,7 @@
   "description": "A handy wrapper for the Web Notifications API",
   "main": "notify.js",
   "devDependencies": {
-    "karma": "~0.8.5"
+    "karma": "~6.4.4"
   },
   "repository": {
     "type": "git",
